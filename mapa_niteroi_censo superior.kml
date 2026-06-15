@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Folder><name>mapa_niteroi_completo</name>
+  <Placemark id="mapa_niteroi_completo.1">
+	<name>Estácio Unidade I (Henrique Kopke)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;Estácio Unidade I (Henrique Kopke)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 5863&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Análise E Desenvolvimento De Sistemas (182 alunos)&lt;br&gt;Biomedicina (350 alunos)&lt;br&gt;Ciência Da Computação (281 alunos)&lt;br&gt;Direito (1317 alunos)&lt;br&gt;Enfermagem (657 alunos)&lt;br&gt;Engenharia Ambiental E Sanitária (35 alunos)&lt;br&gt;Engenharia Civil (181 alunos)&lt;br&gt;Engenharia De Produção (100 alunos)&lt;br&gt;Engenharia Elétrica (124 alunos)&lt;br&gt;Engenharia Mecânica (201 alunos)&lt;br&gt;Farmácia (192 alunos)&lt;br&gt;Fisioterapia (322 alunos)&lt;br&gt;Jornalismo (138 alunos)&lt;br&gt;Medicina Veterinária (279 alunos)&lt;br&gt;Nutrição (266 alunos)&lt;br&gt;Odontologia (87 alunos)&lt;br&gt;Psicologia (821 alunos)&lt;br&gt;Publicidade E Propaganda (206 alunos)&lt;br&gt;Sistemas De Informação (124 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.120153,-22.895411</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.2">
+	<name>Estácio Unidade II (Conceição)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;Estácio Unidade II (Conceição)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 814&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (274 alunos)&lt;br&gt;Arquitetura E Urbanismo (229 alunos)&lt;br&gt;Ciências Contábeis (157 alunos)&lt;br&gt;Design De Interiores (32 alunos)&lt;br&gt;Gestão De Recursos Humanos (33 alunos)&lt;br&gt;Pedagogia (68 alunos)&lt;br&gt;Turismo (21 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.120028,-22.894094</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.3">
+	<name>FAMATH - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;FAMATH - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 1018&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (59 alunos)&lt;br&gt;Ciências Biológicas (110 alunos)&lt;br&gt;Farmácia (8 alunos)&lt;br&gt;Nutrição (60 alunos)&lt;br&gt;Pedagogia (153 alunos)&lt;br&gt;Psicologia (628 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.130328,-22.898531</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.4">
+	<name>ISAFAC - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;ISAFAC - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 105&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Terapia Ocupacional (105 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.108928,-22.882114</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.5">
+	<name>UCAM - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UCAM - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 758&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (36 alunos)&lt;br&gt;Ciências Contábeis (64 alunos)&lt;br&gt;Direito (658 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.123475,-22.893692</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.6">
+	<name>UFF Direito (Ingá)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Direito (Ingá)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 1064&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Direito (1064 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.125894,-22.903536</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.7">
+	<name>UFF Enfermagem (Centro)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Enfermagem (Centro)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 537&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Enfermagem (537 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.116886,-22.895081</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.8">
+	<name>UFF Gragoatá (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Gragoatá (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 8968&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Antropologia (195 alunos)&lt;br&gt;Biblioteconomia E Documentação (333 alunos)&lt;br&gt;Ciências Econômicas (861 alunos)&lt;br&gt;Ciências Sociais (257 alunos)&lt;br&gt;Ciências Sociais (223 alunos)&lt;br&gt;Filosofia (203 alunos)&lt;br&gt;Filosofia (179 alunos)&lt;br&gt;Geografia (227 alunos)&lt;br&gt;Geografia (271 alunos)&lt;br&gt;História (836 alunos)&lt;br&gt;História (129 alunos)&lt;br&gt;Hotelaria (274 alunos)&lt;br&gt;Letras - Alemão (54 alunos)&lt;br&gt;Letras - Alemão (14 alunos)&lt;br&gt;Letras - Espanhol (126 alunos)&lt;br&gt;Letras - Francês (93 alunos)&lt;br&gt;Letras - Francês (32 alunos)&lt;br&gt;Letras - Grego (38 alunos)&lt;br&gt;Letras - Grego (11 alunos)&lt;br&gt;Letras - Inglês (167 alunos)&lt;br&gt;Letras - Italiano (68 alunos)&lt;br&gt;Letras - Italiano (7 alunos)&lt;br&gt;Letras - Latim (55 alunos)&lt;br&gt;Letras - Português (307 alunos)&lt;br&gt;Pedagogia (785 alunos)&lt;br&gt;Psicologia (0 alunos)&lt;br&gt;Psicologia (525 alunos)&lt;br&gt;Segurança Pública (627 alunos)&lt;br&gt;Serviço Social (955 alunos)&lt;br&gt;Sociologia (528 alunos)&lt;br&gt;Turismo (588 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.131744,-22.898592</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.9">
+	<name>UFF IACS (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF IACS (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 2290&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Arquivologia (349 alunos)&lt;br&gt;Artes (171 alunos)&lt;br&gt;Cinema E Audiovisual (409 alunos)&lt;br&gt;Cinema E Audiovisual (126 alunos)&lt;br&gt;Comunicação Social - Publicidade E Propaganda (280 alunos)&lt;br&gt;Estudos De Mídia (328 alunos)&lt;br&gt;Jornalismo (281 alunos)&lt;br&gt;Produção Cultural (346 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.127836,-22.901219</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.10">
+	<name>UFF Praia Vermelha (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Praia Vermelha (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 7211&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Arquitetura E Urbanismo (434 alunos)&lt;br&gt;Ciência Ambiental (195 alunos)&lt;br&gt;Ciência Da Computação (666 alunos)&lt;br&gt;Desenho Industrial (414 alunos)&lt;br&gt;Educação Física (272 alunos)&lt;br&gt;Engenharia Agrícola E Ambiental (286 alunos)&lt;br&gt;Engenharia Civil (465 alunos)&lt;br&gt;Engenharia De Petróleo (155 alunos)&lt;br&gt;Engenharia De Produção (461 alunos)&lt;br&gt;Engenharia De Recursos Hídricos E Do Meio Ambiente (478 alunos)&lt;br&gt;Engenharia De Telecomunicações (321 alunos)&lt;br&gt;Engenharia Elétrica (380 alunos)&lt;br&gt;Engenharia Mecânica (396 alunos)&lt;br&gt;Engenharia Química (431 alunos)&lt;br&gt;Estatística (259 alunos)&lt;br&gt;Física (227 alunos)&lt;br&gt;Física (149 alunos)&lt;br&gt;Geofisica (150 alunos)&lt;br&gt;Matemática (345 alunos)&lt;br&gt;Matemática (101 alunos)&lt;br&gt;Química (273 alunos)&lt;br&gt;Química (165 alunos)&lt;br&gt;Química Industrial (188 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.131725,-22.904836</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.11">
+	<name>UFF Valonguinho (Centro)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Valonguinho (Centro)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 6695&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (342 alunos)&lt;br&gt;Administração Pública (174 alunos)&lt;br&gt;Biomedicina (260 alunos)&lt;br&gt;Ciências Atuariais (353 alunos)&lt;br&gt;Ciências Biológicas (241 alunos)&lt;br&gt;Ciências Biológicas (366 alunos)&lt;br&gt;Ciências Contábeis (416 alunos)&lt;br&gt;Farmácia (707 alunos)&lt;br&gt;Medicina (1144 alunos)&lt;br&gt;Nutrição (403 alunos)&lt;br&gt;Odontologia (402 alunos)&lt;br&gt;Processos Gerenciais (336 alunos)&lt;br&gt;Relações Internacionais (657 alunos)&lt;br&gt;Sistemas De Informação (894 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.125569,-22.896664</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.12">
+	<name>UFF Veterinária (Icaraí)</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UFF Veterinária (Icaraí)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 614&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Medicina Veterinária (614 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.098319,-22.905667</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.13">
+	<name>UNIAN-RJ - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UNIAN-RJ - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 2498&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (160 alunos)&lt;br&gt;Arquitetura E Urbanismo (26 alunos)&lt;br&gt;Biomedicina (97 alunos)&lt;br&gt;Ciência Da Computação (205 alunos)&lt;br&gt;Ciências Contábeis (6 alunos)&lt;br&gt;Design De Moda (76 alunos)&lt;br&gt;Direito (558 alunos)&lt;br&gt;Educação Física (3 alunos)&lt;br&gt;Enfermagem (217 alunos)&lt;br&gt;Engenharia Civil (69 alunos)&lt;br&gt;Engenharia De Controle E Automação (11 alunos)&lt;br&gt;Engenharia De Produção (15 alunos)&lt;br&gt;Engenharia Elétrica (28 alunos)&lt;br&gt;Engenharia Mecânica (75 alunos)&lt;br&gt;Farmácia (82 alunos)&lt;br&gt;Fisioterapia (83 alunos)&lt;br&gt;Gestão De Recursos Humanos (0 alunos)&lt;br&gt;Jornalismo (1 alunos)&lt;br&gt;Medicina Veterinária (9 alunos)&lt;br&gt;Medicina Veterinária (48 alunos)&lt;br&gt;Nutrição (55 alunos)&lt;br&gt;Odontologia (355 alunos)&lt;br&gt;Psicologia (313 alunos)&lt;br&gt;Publicidade E Propaganda (3 alunos)&lt;br&gt;Serviço Social (3 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.124642,-22.886869</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.14">
+	<name>UNILASALLE/RJ - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UNILASALLE/RJ - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 3889&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (248 alunos)&lt;br&gt;Arquitetura E Urbanismo (463 alunos)&lt;br&gt;Biomedicina (38 alunos)&lt;br&gt;Ciências Contábeis (126 alunos)&lt;br&gt;Direito (661 alunos)&lt;br&gt;Enfermagem (87 alunos)&lt;br&gt;Engenharia Civil (86 alunos)&lt;br&gt;Engenharia De Produção (73 alunos)&lt;br&gt;Fisioterapia (120 alunos)&lt;br&gt;Gastronomia (128 alunos)&lt;br&gt;Gestão De Recursos Humanos (34 alunos)&lt;br&gt;História (15 alunos)&lt;br&gt;Marketing (82 alunos)&lt;br&gt;Nutrição (153 alunos)&lt;br&gt;Pedagogia (83 alunos)&lt;br&gt;Psicologia (547 alunos)&lt;br&gt;Publicidade E Propaganda (229 alunos)&lt;br&gt;Relações Internacionais (149 alunos)&lt;br&gt;Sistemas De Informação (567 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.1068,-22.89715</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_completo.15">
+	<name>UNIVERSO - Campus Único</name>
+	<description>&lt;div style='font-family:Arial; min-width:250px;'&gt;&lt;h3&gt;UNIVERSO - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 5157&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos:&lt;/b&gt;&lt;br&gt;Administração (146 alunos)&lt;br&gt;Biomedicina (212 alunos)&lt;br&gt;Comunicação Social - Publicidade E Propaganda (105 alunos)&lt;br&gt;Direito (938 alunos)&lt;br&gt;Educação Física (101 alunos)&lt;br&gt;Educação Física (381 alunos)&lt;br&gt;Enfermagem (870 alunos)&lt;br&gt;Engenharia Civil (155 alunos)&lt;br&gt;Engenharia De Produção (1 alunos)&lt;br&gt;Estética E Cosmética (19 alunos)&lt;br&gt;Farmácia (110 alunos)&lt;br&gt;Fisioterapia (460 alunos)&lt;br&gt;Jornalismo (42 alunos)&lt;br&gt;Medicina Veterinária (183 alunos)&lt;br&gt;Nutrição (215 alunos)&lt;br&gt;Odontologia (549 alunos)&lt;br&gt;Psicologia (670 alunos)&lt;/div&gt;</description>
+      <Point><coordinates>-43.118778,-22.889222</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

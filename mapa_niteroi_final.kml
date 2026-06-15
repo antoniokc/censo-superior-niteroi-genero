@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="mapa_niteroi_final" id="mapa_niteroi_final">
+	<SimpleField name="CAMPUS" type="string"></SimpleField>
+	<SimpleField name="Total_Matriculas" type="float"></SimpleField>
+	<SimpleField name="Cursos" type="string"></SimpleField>
+</Schema>
+<Folder><name>mapa_niteroi_final</name>
+  <Placemark id="mapa_niteroi_final.1">
+	<name>Estácio Unidade I (Henrique Kopke)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;Estácio Unidade I (Henrique Kopke)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 5.863&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 1.317&lt;br&gt;• Psicologia:   821&lt;br&gt;• Enfermagem:   657&lt;br&gt;• Biomedicina:   350&lt;br&gt;• Fisioterapia:   322&lt;br&gt;• Ciência Da Computação:   281&lt;br&gt;• Medicina Veterinária:   279&lt;br&gt;• Nutrição:   266&lt;br&gt;• Publicidade E Propaganda:   206&lt;br&gt;• Engenharia Mecânica:   201&lt;br&gt;• Farmácia:   192&lt;br&gt;• Análise E Desenvolvimento De Sistemas:   182&lt;br&gt;• Engenharia Civil:   181&lt;br&gt;• Jornalismo:   138&lt;br&gt;• Engenharia Elétrica:   124&lt;br&gt;• Sistemas De Informação:   124&lt;br&gt;• Engenharia De Produção:   100&lt;br&gt;• Odontologia:    87&lt;br&gt;• Engenharia Ambiental E Sanitária:    35&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">Estácio Unidade I (Henrique Kopke)</SimpleData>
+		<SimpleData name="Total_Matriculas">5863</SimpleData>
+		<SimpleData name="Cursos">• Direito: 1.317&lt;br&gt;• Psicologia:   821&lt;br&gt;• Enfermagem:   657&lt;br&gt;• Biomedicina:   350&lt;br&gt;• Fisioterapia:   322&lt;br&gt;• Ciência Da Computação:   281&lt;br&gt;• Medicina Veterinária:   279&lt;br&gt;• Nutrição:   266&lt;br&gt;• Publicidade E Propaganda:   206&lt;br&gt;• Engenharia Mecânica:   201&lt;br&gt;• Farmácia:   192&lt;br&gt;• Análise E Desenvolvimento De Sistemas:   182&lt;br&gt;• Engenharia Civil:   181&lt;br&gt;• Jornalismo:   138&lt;br&gt;• Engenharia Elétrica:   124&lt;br&gt;• Sistemas De Informação:   124&lt;br&gt;• Engenharia De Produção:   100&lt;br&gt;• Odontologia:    87&lt;br&gt;• Engenharia Ambiental E Sanitária:    35</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.120153,-22.895411</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.2">
+	<name>Estácio Unidade II (Conceição)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;Estácio Unidade II (Conceição)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt;   814&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Administração: 274&lt;br&gt;• Arquitetura E Urbanismo: 229&lt;br&gt;• Ciências Contábeis: 157&lt;br&gt;• Pedagogia:  68&lt;br&gt;• Gestão De Recursos Humanos:  33&lt;br&gt;• Design De Interiores:  32&lt;br&gt;• Turismo:  21&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">Estácio Unidade II (Conceição)</SimpleData>
+		<SimpleData name="Total_Matriculas">814</SimpleData>
+		<SimpleData name="Cursos">• Administração: 274&lt;br&gt;• Arquitetura E Urbanismo: 229&lt;br&gt;• Ciências Contábeis: 157&lt;br&gt;• Pedagogia:  68&lt;br&gt;• Gestão De Recursos Humanos:  33&lt;br&gt;• Design De Interiores:  32&lt;br&gt;• Turismo:  21</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.120028,-22.894094</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.3">
+	<name>FAMATH - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;FAMATH - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 1.018&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Psicologia: 628&lt;br&gt;• Pedagogia: 153&lt;br&gt;• Ciências Biológicas: 110&lt;br&gt;• Nutrição:  60&lt;br&gt;• Administração:  59&lt;br&gt;• Farmácia:   8&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">FAMATH - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">1018</SimpleData>
+		<SimpleData name="Cursos">• Psicologia: 628&lt;br&gt;• Pedagogia: 153&lt;br&gt;• Ciências Biológicas: 110&lt;br&gt;• Nutrição:  60&lt;br&gt;• Administração:  59&lt;br&gt;• Farmácia:   8</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.130328,-22.898531</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.4">
+	<name>ISAFAC - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;ISAFAC - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt;   105&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Terapia Ocupacional: 105&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">ISAFAC - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">105</SimpleData>
+		<SimpleData name="Cursos">• Terapia Ocupacional: 105</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.108928,-22.882114</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.5">
+	<name>UCAM - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UCAM - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt;   758&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 658&lt;br&gt;• Ciências Contábeis:  64&lt;br&gt;• Administração:  36&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UCAM - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">758</SimpleData>
+		<SimpleData name="Cursos">• Direito: 658&lt;br&gt;• Ciências Contábeis:  64&lt;br&gt;• Administração:  36</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.123475,-22.893692</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.6">
+	<name>UFF Direito (Ingá)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Direito (Ingá)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 1.064&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 1.064&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Direito (Ingá)</SimpleData>
+		<SimpleData name="Total_Matriculas">1064</SimpleData>
+		<SimpleData name="Cursos">• Direito: 1.064</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.125894,-22.903536</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.7">
+	<name>UFF Enfermagem (Centro)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Enfermagem (Centro)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt;   537&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Enfermagem: 537&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Enfermagem (Centro)</SimpleData>
+		<SimpleData name="Total_Matriculas">537</SimpleData>
+		<SimpleData name="Cursos">• Enfermagem: 537</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.116886,-22.895081</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.8">
+	<name>UFF Gragoatá (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Gragoatá (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 8.968&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• História: 965&lt;br&gt;• Serviço Social: 955&lt;br&gt;• Ciências Econômicas: 861&lt;br&gt;• Pedagogia: 785&lt;br&gt;• Segurança Pública: 627&lt;br&gt;• Turismo: 588&lt;br&gt;• Sociologia: 528&lt;br&gt;• Psicologia: 525&lt;br&gt;• Geografia: 498&lt;br&gt;• Ciências Sociais: 480&lt;br&gt;• Filosofia: 382&lt;br&gt;• Biblioteconomia E Documentação: 333&lt;br&gt;• Letras - Português: 307&lt;br&gt;• Hotelaria: 274&lt;br&gt;• Antropologia: 195&lt;br&gt;• Letras - Inglês: 167&lt;br&gt;• Letras - Espanhol: 126&lt;br&gt;• Letras - Francês: 125&lt;br&gt;• Letras - Italiano:  75&lt;br&gt;• Letras - Alemão:  68&lt;br&gt;• Letras - Latim:  55&lt;br&gt;• Letras - Grego:  49&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Gragoatá (S. Domingos)</SimpleData>
+		<SimpleData name="Total_Matriculas">8968</SimpleData>
+		<SimpleData name="Cursos">• História: 965&lt;br&gt;• Serviço Social: 955&lt;br&gt;• Ciências Econômicas: 861&lt;br&gt;• Pedagogia: 785&lt;br&gt;• Segurança Pública: 627&lt;br&gt;• Turismo: 588&lt;br&gt;• Sociologia: 528&lt;br&gt;• Psicologia: 525&lt;br&gt;• Geografia: 498&lt;br&gt;• Ciências Sociais: 480&lt;br&gt;• Filosofia: 382&lt;br&gt;• Biblioteconomia E Documentação: 333&lt;br&gt;• Letras - Português: 307&lt;br&gt;• Hotelaria: 274&lt;br&gt;• Antropologia: 195&lt;br&gt;• Letras - Inglês: 167&lt;br&gt;• Letras - Espanhol: 126&lt;br&gt;• Letras - Francês: 125&lt;br&gt;• Letras - Italiano:  75&lt;br&gt;• Letras - Alemão:  68&lt;br&gt;• Letras - Latim:  55&lt;br&gt;• Letras - Grego:  49</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.131744,-22.898592</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.9">
+	<name>UFF IACS (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF IACS (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 2.290&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Cinema E Audiovisual: 535&lt;br&gt;• Arquivologia: 349&lt;br&gt;• Produção Cultural: 346&lt;br&gt;• Estudos De Mídia: 328&lt;br&gt;• Jornalismo: 281&lt;br&gt;• Comunicação Social - Publicidade E Propaganda: 280&lt;br&gt;• Artes: 171&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF IACS (S. Domingos)</SimpleData>
+		<SimpleData name="Total_Matriculas">2290</SimpleData>
+		<SimpleData name="Cursos">• Cinema E Audiovisual: 535&lt;br&gt;• Arquivologia: 349&lt;br&gt;• Produção Cultural: 346&lt;br&gt;• Estudos De Mídia: 328&lt;br&gt;• Jornalismo: 281&lt;br&gt;• Comunicação Social - Publicidade E Propaganda: 280&lt;br&gt;• Artes: 171</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.127836,-22.901219</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.10">
+	<name>UFF Praia Vermelha (S. Domingos)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Praia Vermelha (S. Domingos)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 7.211&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Ciência Da Computação: 666&lt;br&gt;• Engenharia De Recursos Hídricos E Do Meio Ambiente: 478&lt;br&gt;• Engenharia Civil: 465&lt;br&gt;• Engenharia De Produção: 461&lt;br&gt;• Matemática: 446&lt;br&gt;• Química: 438&lt;br&gt;• Arquitetura E Urbanismo: 434&lt;br&gt;• Engenharia Química: 431&lt;br&gt;• Desenho Industrial: 414&lt;br&gt;• Engenharia Mecânica: 396&lt;br&gt;• Engenharia Elétrica: 380&lt;br&gt;• Física: 376&lt;br&gt;• Engenharia De Telecomunicações: 321&lt;br&gt;• Engenharia Agrícola E Ambiental: 286&lt;br&gt;• Educação Física: 272&lt;br&gt;• Estatística: 259&lt;br&gt;• Ciência Ambiental: 195&lt;br&gt;• Química Industrial: 188&lt;br&gt;• Engenharia De Petróleo: 155&lt;br&gt;• Geofisica: 150&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Praia Vermelha (S. Domingos)</SimpleData>
+		<SimpleData name="Total_Matriculas">7211</SimpleData>
+		<SimpleData name="Cursos">• Ciência Da Computação: 666&lt;br&gt;• Engenharia De Recursos Hídricos E Do Meio Ambiente: 478&lt;br&gt;• Engenharia Civil: 465&lt;br&gt;• Engenharia De Produção: 461&lt;br&gt;• Matemática: 446&lt;br&gt;• Química: 438&lt;br&gt;• Arquitetura E Urbanismo: 434&lt;br&gt;• Engenharia Química: 431&lt;br&gt;• Desenho Industrial: 414&lt;br&gt;• Engenharia Mecânica: 396&lt;br&gt;• Engenharia Elétrica: 380&lt;br&gt;• Física: 376&lt;br&gt;• Engenharia De Telecomunicações: 321&lt;br&gt;• Engenharia Agrícola E Ambiental: 286&lt;br&gt;• Educação Física: 272&lt;br&gt;• Estatística: 259&lt;br&gt;• Ciência Ambiental: 195&lt;br&gt;• Química Industrial: 188&lt;br&gt;• Engenharia De Petróleo: 155&lt;br&gt;• Geofisica: 150</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.131725,-22.904836</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.11">
+	<name>UFF Valonguinho (Centro)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Valonguinho (Centro)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 6.695&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Medicina: 1.144&lt;br&gt;• Sistemas De Informação:   894&lt;br&gt;• Farmácia:   707&lt;br&gt;• Relações Internacionais:   657&lt;br&gt;• Ciências Biológicas:   607&lt;br&gt;• Ciências Contábeis:   416&lt;br&gt;• Nutrição:   403&lt;br&gt;• Odontologia:   402&lt;br&gt;• Ciências Atuariais:   353&lt;br&gt;• Administração:   342&lt;br&gt;• Processos Gerenciais:   336&lt;br&gt;• Biomedicina:   260&lt;br&gt;• Administração Pública:   174&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Valonguinho (Centro)</SimpleData>
+		<SimpleData name="Total_Matriculas">6695</SimpleData>
+		<SimpleData name="Cursos">• Medicina: 1.144&lt;br&gt;• Sistemas De Informação:   894&lt;br&gt;• Farmácia:   707&lt;br&gt;• Relações Internacionais:   657&lt;br&gt;• Ciências Biológicas:   607&lt;br&gt;• Ciências Contábeis:   416&lt;br&gt;• Nutrição:   403&lt;br&gt;• Odontologia:   402&lt;br&gt;• Ciências Atuariais:   353&lt;br&gt;• Administração:   342&lt;br&gt;• Processos Gerenciais:   336&lt;br&gt;• Biomedicina:   260&lt;br&gt;• Administração Pública:   174</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.125569,-22.896664</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.12">
+	<name>UFF Veterinária (Icaraí)</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UFF Veterinária (Icaraí)&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt;   614&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Medicina Veterinária: 614&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UFF Veterinária (Icaraí)</SimpleData>
+		<SimpleData name="Total_Matriculas">614</SimpleData>
+		<SimpleData name="Cursos">• Medicina Veterinária: 614</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.098319,-22.905667</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.13">
+	<name>UNIAN-RJ - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UNIAN-RJ - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 2.498&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 558&lt;br&gt;• Odontologia: 355&lt;br&gt;• Psicologia: 313&lt;br&gt;• Enfermagem: 217&lt;br&gt;• Ciência Da Computação: 205&lt;br&gt;• Administração: 160&lt;br&gt;• Biomedicina:  97&lt;br&gt;• Fisioterapia:  83&lt;br&gt;• Farmácia:  82&lt;br&gt;• Design De Moda:  76&lt;br&gt;• Engenharia Mecânica:  75&lt;br&gt;• Engenharia Civil:  69&lt;br&gt;• Medicina Veterinária:  57&lt;br&gt;• Nutrição:  55&lt;br&gt;• Engenharia Elétrica:  28&lt;br&gt;• Arquitetura E Urbanismo:  26&lt;br&gt;• Engenharia De Produção:  15&lt;br&gt;• Engenharia De Controle E Automação:  11&lt;br&gt;• Ciências Contábeis:   6&lt;br&gt;• Educação Física:   3&lt;br&gt;• Publicidade E Propaganda:   3&lt;br&gt;• Serviço Social:   3&lt;br&gt;• Jornalismo:   1&lt;br&gt;• Gestão De Recursos Humanos:   0&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UNIAN-RJ - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">2498</SimpleData>
+		<SimpleData name="Cursos">• Direito: 558&lt;br&gt;• Odontologia: 355&lt;br&gt;• Psicologia: 313&lt;br&gt;• Enfermagem: 217&lt;br&gt;• Ciência Da Computação: 205&lt;br&gt;• Administração: 160&lt;br&gt;• Biomedicina:  97&lt;br&gt;• Fisioterapia:  83&lt;br&gt;• Farmácia:  82&lt;br&gt;• Design De Moda:  76&lt;br&gt;• Engenharia Mecânica:  75&lt;br&gt;• Engenharia Civil:  69&lt;br&gt;• Medicina Veterinária:  57&lt;br&gt;• Nutrição:  55&lt;br&gt;• Engenharia Elétrica:  28&lt;br&gt;• Arquitetura E Urbanismo:  26&lt;br&gt;• Engenharia De Produção:  15&lt;br&gt;• Engenharia De Controle E Automação:  11&lt;br&gt;• Ciências Contábeis:   6&lt;br&gt;• Educação Física:   3&lt;br&gt;• Publicidade E Propaganda:   3&lt;br&gt;• Serviço Social:   3&lt;br&gt;• Jornalismo:   1&lt;br&gt;• Gestão De Recursos Humanos:   0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.124642,-22.886869</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.14">
+	<name>UNILASALLE/RJ - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UNILASALLE/RJ - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 3.889&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 661&lt;br&gt;• Sistemas De Informação: 567&lt;br&gt;• Psicologia: 547&lt;br&gt;• Arquitetura E Urbanismo: 463&lt;br&gt;• Administração: 248&lt;br&gt;• Publicidade E Propaganda: 229&lt;br&gt;• Nutrição: 153&lt;br&gt;• Relações Internacionais: 149&lt;br&gt;• Gastronomia: 128&lt;br&gt;• Ciências Contábeis: 126&lt;br&gt;• Fisioterapia: 120&lt;br&gt;• Enfermagem:  87&lt;br&gt;• Engenharia Civil:  86&lt;br&gt;• Pedagogia:  83&lt;br&gt;• Marketing:  82&lt;br&gt;• Engenharia De Produção:  73&lt;br&gt;• Biomedicina:  38&lt;br&gt;• Gestão De Recursos Humanos:  34&lt;br&gt;• História:  15&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UNILASALLE/RJ - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">3889</SimpleData>
+		<SimpleData name="Cursos">• Direito: 661&lt;br&gt;• Sistemas De Informação: 567&lt;br&gt;• Psicologia: 547&lt;br&gt;• Arquitetura E Urbanismo: 463&lt;br&gt;• Administração: 248&lt;br&gt;• Publicidade E Propaganda: 229&lt;br&gt;• Nutrição: 153&lt;br&gt;• Relações Internacionais: 149&lt;br&gt;• Gastronomia: 128&lt;br&gt;• Ciências Contábeis: 126&lt;br&gt;• Fisioterapia: 120&lt;br&gt;• Enfermagem:  87&lt;br&gt;• Engenharia Civil:  86&lt;br&gt;• Pedagogia:  83&lt;br&gt;• Marketing:  82&lt;br&gt;• Engenharia De Produção:  73&lt;br&gt;• Biomedicina:  38&lt;br&gt;• Gestão De Recursos Humanos:  34&lt;br&gt;• História:  15</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.1068,-22.89715</coordinates></Point>
+  </Placemark>
+  <Placemark id="mapa_niteroi_final.15">
+	<name>UNIVERSO - Campus Único</name>
+	<description>&lt;div style='font-family:Arial;'&gt;&lt;h3&gt;UNIVERSO - Campus Único&lt;/h3&gt;&lt;b&gt;Total de Matrículas:&lt;/b&gt; 5.157&lt;br&gt;&lt;br&gt;&lt;b&gt;Cursos ofertados:&lt;/b&gt;&lt;br&gt;• Direito: 938&lt;br&gt;• Enfermagem: 870&lt;br&gt;• Psicologia: 670&lt;br&gt;• Odontologia: 549&lt;br&gt;• Educação Física: 482&lt;br&gt;• Fisioterapia: 460&lt;br&gt;• Nutrição: 215&lt;br&gt;• Biomedicina: 212&lt;br&gt;• Medicina Veterinária: 183&lt;br&gt;• Engenharia Civil: 155&lt;br&gt;• Administração: 146&lt;br&gt;• Farmácia: 110&lt;br&gt;• Comunicação Social - Publicidade E Propaganda: 105&lt;br&gt;• Jornalismo:  42&lt;br&gt;• Estética E Cosmética:  19&lt;br&gt;• Engenharia De Produção:   1&lt;/div&gt;</description>
+	<ExtendedData><SchemaData schemaUrl="#mapa_niteroi_final">
+		<SimpleData name="CAMPUS">UNIVERSO - Campus Único</SimpleData>
+		<SimpleData name="Total_Matriculas">5157</SimpleData>
+		<SimpleData name="Cursos">• Direito: 938&lt;br&gt;• Enfermagem: 870&lt;br&gt;• Psicologia: 670&lt;br&gt;• Odontologia: 549&lt;br&gt;• Educação Física: 482&lt;br&gt;• Fisioterapia: 460&lt;br&gt;• Nutrição: 215&lt;br&gt;• Biomedicina: 212&lt;br&gt;• Medicina Veterinária: 183&lt;br&gt;• Engenharia Civil: 155&lt;br&gt;• Administração: 146&lt;br&gt;• Farmácia: 110&lt;br&gt;• Comunicação Social - Publicidade E Propaganda: 105&lt;br&gt;• Jornalismo:  42&lt;br&gt;• Estética E Cosmética:  19&lt;br&gt;• Engenharia De Produção:   1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-43.118778,-22.889222</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
