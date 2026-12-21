@@ -15,7 +15,7 @@ conhecimento e tipo de instituição.
 
 ## Dados
 Microdados do Censo da Educação Superior (INEP), 2015–2024. Não estão
-no repositório; baixe em <link INEP> e ajuste o caminho em `scripts/`.
+no repositório; baixe em [INEP – Microdados do Censo da Educação Superior](https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior)
 
 ## Como rodar
 R ≥ 4.x · tidyverse, openxlsx, writexl, readxl, stringi
@@ -23,4 +23,4 @@ R ≥ 4.x · tidyverse, openxlsx, writexl, readxl, stringi
 ## Resultados
 (print do mapa + 2 ou 3 achados principais)
 
-![Mapa das instituições de ensino superior em Niterói](mapas/mapa_niteroi_clean.png)
+![Mapa das instituições de ensino superior em Niterói](mapa_niteroi_clean.png)
