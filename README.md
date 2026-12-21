@@ -5,7 +5,7 @@ município de Niterói, com foco no perfil de matrículas, ingressantes e
 concluintes, e nas desigualdades de gênero.
 
 ## Por que fiz
-Trabalho desenvolvido na SSAGI/SEPLAG Niterói para subsidiar
+Trabalho desenvolvido na DGI/SSAGI para subsidiar
 diagnósticos sobre a oferta e o perfil do ensino superior no município.
 
 ## Objetivo
