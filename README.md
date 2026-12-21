@@ -23,4 +23,4 @@ R ≥ 4.x · tidyverse, openxlsx, writexl, readxl, stringi
 ## Resultados
 (print do mapa + 2 ou 3 achados principais)
 
-![Mapa das instituições de ensino superior em Niterói](mapa_niteroi_clean.png)
+![Mapa das instituições de ensino superior em Niterói](mapas/mapa_niteroi_clean.png)
